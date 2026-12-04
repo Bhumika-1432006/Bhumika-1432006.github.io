@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bhumika Gurav, AI developer</title>
+<meta name="description" content="Bhumika Gurav builds AI agents and simulations, and contributes to open source. AI developer intern at Dakini AI, Bengaluru.">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+<meta property="og:title" content="Bhumika Gurav, AI developer">
+<meta property="og:description" content="AI agents, simulations and open source.">
+<meta property="og:image" content="https://bhumika-1432006.github.io/img/me.jpg">
+<meta property="og:url" content="https://bhumika-1432006.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/me.jpg">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f4f0e8;--card:#fbf9f4;--ink:#211c17;--muted:#665d53;--line:#e0d8ca;--dot:#d3c8b6;
+  --bronze:#8d5c1e;--tint:#f1e6d4;--wait:#b8482c;--lift:0 1px 2px rgba(70,50,20,.07),0 10px 28px rgba(70,50,20,.07);
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#191613;--card:#221e1a;--ink:#eee7dc;--muted:#ada396;--line:#3a332b;--dot:#362f28;
+  --bronze:#d9a967;--tint:#33291c;--wait:#ee8a68;--lift:0 1px 2px rgba(0,0,0,.3),0 12px 30px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:0;-webkit-text-size-adjust:100%}
+body{background:radial-gradient(circle,var(--dot) 1px,transparent 1.4px) 0 0/26px 26px var(--bg);color:var(--ink);font:400 17px/1.65 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none;padding:0}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.wrap{width:min(1240px,100% - 56px);margin-inline:auto}
+.mono{font:400 13px/1.5 "DM Mono",ui-monospace,monospace}
+.wide{font-stretch:125%;font-weight:700;letter-spacing:-.025em;line-height:1.15}
+em{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--bronze)}
+.quiet{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--lift)}
+.link{color:var(--bronze);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.link:hover{text-decoration-thickness:2px}
+
+/* menu */
+.bar{position:sticky;top:14px;z-index:20;display:flex;align-items:center;gap:24px;padding:10px 12px 10px 22px;border-radius:99px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(12px)}
+.bar .me{font-size:16px;margin-right:auto}
+.bar nav{display:flex;gap:4px}
+.bar nav a{padding:7px 13px;border-radius:99px}
+.bar nav a:hover,.bar nav a.on{background:var(--tint);color:var(--bronze)}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:8px;background:var(--card);box-shadow:var(--lift);transition:transform .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--bronze)}
+.btn.main{border-color:var(--bronze);color:var(--bronze)}
+.bar .btn{box-shadow:none;border-radius:99px;padding:7px 15px}
+.bar .theme{min-width:66px}
+
+/* opening */
+.hero{position:relative;text-align:center;padding:78px 0 64px}
+.hero h1{font-stretch:125%;font-weight:800;font-size:clamp(52px,11.4vw,158px);line-height:.94;letter-spacing:-.045em;margin:16px 0 22px}
+.hero .now{color:var(--bronze)}
+.tag{font-size:clamp(23px,2.6vw,34px);line-height:1.3;display:block;color:var(--muted)}
+.facts{display:flex;justify-content:center;flex-wrap:wrap;gap:18px 46px;margin:34px 0}
+.facts li{display:flex;gap:13px;align-items:center;text-align:left}
+.facts svg{width:26px;flex:none;color:var(--bronze)}
+.facts b{display:block;font-size:16px;font-weight:600;line-height:1.35}
+.facts span{color:var(--muted)}
+.row{display:flex;justify-content:center;gap:12px}
+
+/* hackathon pass */
+.pass{position:absolute;left:34px;top:-60px;width:148px;z-index:3;transform-origin:50% 0;touch-action:none;cursor:grab;user-select:none;text-align:center}
+.pass:active{cursor:grabbing}
+.strap{width:17px;height:170px;margin:auto;background:repeating-linear-gradient(0deg,var(--bronze) 0 22px,color-mix(in srgb,var(--bronze) 78%,var(--card)) 22px 26px)}
+.clip{width:30px;height:13px;margin:-2px auto -5px;border:2px solid var(--muted);border-radius:5px;background:var(--bg);position:relative}
+.pass .card{padding:20px 14px 13px;border-radius:12px;border-color:var(--bronze)}
+.pass .face{background:var(--tint);border-radius:7px;margin-bottom:11px}
+.pass .face img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:7px}
+.pass b{display:block;font-size:15px}
+.pass .mono{font-size:12px;color:var(--muted)}
+
+/* moving strip */
+.strip{border-block:1px solid var(--line);background:var(--card);overflow:hidden;padding:15px 0}
+.strip div{display:flex;width:max-content;animation:slide 55s linear infinite}
+.strip:hover div{animation-play-state:paused}
+.strip span{padding-right:34px;white-space:nowrap}
+.strip span::after{content:"+";color:var(--bronze);padding-left:34px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding-top:112px}
+.path{color:var(--bronze);font-size:15px;margin-bottom:14px}
+h2{font-size:clamp(30px,3.7vw,48px);margin-bottom:34px;text-wrap:balance}
+h2 em{font-size:1.12em}
+h3{font-size:23px}
+.pad{padding:34px}
+
+.about{display:grid;grid-template-columns:7fr 5fr;gap:28px;align-items:start}
+.about h2{margin-bottom:24px}
+.about p+p{margin-top:18px}
+.study li+li{margin-top:26px}
+.study .mono,.when{color:var(--bronze)}
+.study b{display:block;font-size:18px;margin:3px 0}
+
+/* experience */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.stack .card{height:100%;display:flex;flex-direction:column}
+@media(min-width:1001px){.stack .voice{flex:1;flex-direction:column;justify-content:center;gap:30px}.stack .hello{font-size:54px;text-align:center}.stack .wave{flex:none;height:64px;width:60%;justify-content:center}}
+.stack{display:grid;gap:28px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:4px}
+.exp p{margin-top:14px}
+.voice{display:flex;align-items:center;gap:24px;margin-top:24px;padding:18px 20px;background:var(--tint);border-radius:8px}
+.hello{font-size:22px;line-height:1.3;min-width:7.2em}
+.wave{display:flex;align-items:center;gap:5px;height:40px;flex:1}
+.wave i{flex:1;max-width:7px;height:100%;border-radius:4px;background:var(--bronze);transform:scaleY(.25);animation:talk 1.5s ease-in-out infinite alternate}
+@keyframes talk{to{transform:scaleY(var(--h))}}
+.repos{margin-top:22px;border-left:2px solid var(--line);padding-left:24px}
+.repos li{position:relative;padding-bottom:19px}
+.repos li:last-child{padding-bottom:0}
+.repos li::before{content:"";position:absolute;left:-31px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--card);border:2px solid var(--bronze)}
+.repos a{display:flex;justify-content:space-between;gap:14px;font-weight:600}
+.repos a:hover{color:var(--bronze)}
+.repos a span{color:var(--bronze);white-space:nowrap}
+.repos small{font-size:15.5px;line-height:1.5;display:block;color:var(--muted);max-width:44ch}
+
+/* the computer */
+.desk{display:grid;grid-template-columns:minmax(0,7.6fr) 4.4fr;gap:56px;align-items:center}
+.pc{--s:2px solid var(--bronze)}
+.monitor{border:var(--s);border-radius:20px;padding:18px 18px 0;background:var(--card);max-width:560px;margin:auto}
+.screen{display:block;border:var(--s);border-radius:9px;overflow:hidden;aspect-ratio:16/10;background:var(--tint)}
+.screen img{width:100%;height:100%;object-fit:cover}
+.chin{display:flex;justify-content:space-between;align-items:center;padding:9px 6px;color:var(--bronze)}
+.chin::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--bronze)}
+.neck{width:120px;height:30px;margin:-1px auto 0;border-inline:var(--s)}
+.foot{width:250px;height:11px;margin:0 auto 20px;border:var(--s);border-radius:9px 9px 0 0}
+.keys{border:var(--s);border-radius:15px;padding:13px;background:var(--card);display:grid;grid-template-columns:repeat(7,1fr);gap:9px}
+.key{border:1.5px solid var(--bronze);border-bottom-width:5px;border-radius:8px;padding:7px 4px 6px;min-height:56px;display:grid;place-content:center;justify-items:center;text-align:center;background:var(--bg);transition:transform .08s,border-width .08s;line-height:1.3}
+.key b{font:500 16px "DM Mono",monospace;color:var(--bronze)}
+.key span{font-size:13px}
+.key:hover{background:var(--tint)}
+.key:active,.key[aria-pressed=true]{transform:translateY(3px);border-bottom-width:2px;background:var(--tint)}
+.key.space{grid-column:2/7;min-height:46px;color:var(--bronze);font-weight:600}
+.hint{color:var(--bronze);margin-bottom:26px;display:flex;gap:10px;align-items:center}
+.hint svg{width:44px}
+.info h3{font-size:34px;margin-bottom:12px}
+.info p+p{margin-top:12px}
+.info .go{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px}
+.info{min-height:330px}
+.watch{margin-top:20px}
+iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
+
+.small{display:grid;grid-template-columns:repeat(5,1fr);margin-top:60px}
+.small li{padding:24px 22px;border-left:1px solid var(--line)}
+.small li:first-child{border-left:0}
+.small h3{font-size:17px;margin-bottom:6px}
+.small p{font-size:15.5px;line-height:1.5;color:var(--muted);margin-bottom:10px}
+.small a{margin-right:12px;font-size:15.5px}
+
+/* one small demo per project */
+.play{margin-top:60px;scroll-margin-top:90px}
+.picks{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:20px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.picks button{padding:7px 13px;border-radius:99px;color:var(--muted)}
+.picks button:hover{color:var(--bronze)}
+.picks button[aria-pressed=true]{background:var(--tint);color:var(--bronze)}
+.toy{display:grid;grid-template-columns:4fr 8fr;gap:40px;align-items:center;min-height:430px}
+.toy>*{min-width:0}
+.toy h3{font-size:27px;margin-bottom:14px}
+.say{margin-top:16px;min-height:3.3em}
+.say b,.bad{color:var(--wait)}.say b.ok{color:var(--bronze)}
+.modes .mid{justify-content:center;font-weight:600}
+.modes button:hover{border-color:var(--bronze)}
+.ask{font-size:23px;line-height:1.4;font-weight:600;margin:8px 0 22px;min-height:2.8em}
+.race{display:grid;grid-template-columns:auto 1fr 3.6em;gap:10px 14px;align-items:center;margin-bottom:22px}
+.race i{height:22px;border-radius:5px;background:var(--tint);border:1.5px solid var(--bronze);width:0;transition:width .7s}
+.race i.up{border-color:var(--wait)}
+.class{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;position:relative;overflow:hidden;padding:4px}
+.seat{border:1.5px solid var(--line);border-radius:9px;padding:14% 18%;background:var(--bg);color:var(--ink)}
+.seat:hover{border-color:var(--bronze)}
+.seat svg{width:100%;transition:opacity .2s}
+.back{opacity:0}.seat[data-s="1"] .back{opacity:1}
+.seat[data-s="2"] svg{opacity:0}.seat[data-s="2"]{border-style:dashed}
+.seat.found{border-color:var(--bronze);background:var(--tint);color:var(--bronze)}
+.seat.lost{border-color:var(--wait)}
+.class::after{content:"";position:absolute;inset:0 auto 0 -8px;width:4px;background:var(--bronze);opacity:0}
+.class.snap::after{animation:sweep 1s linear}
+@keyframes sweep{from{left:0;opacity:1}to{left:100%;opacity:1}}
+.racks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+.rack{border:2px solid var(--bronze);border-radius:10px;padding:14px;min-height:112px;background:var(--bg);line-height:1.4;transition:transform .3s,opacity .3s}
+.rack b{display:block;font-size:16px}.rack span{font-size:14.5px;color:var(--muted)}
+.rack.gone{border:2px dashed var(--wait);transform:rotate(-4deg) translateY(6px)}.rack.gone span{color:var(--wait)}
+.rack.ping{background:var(--tint)}
+.orders{display:flex;flex-wrap:wrap;gap:9px}
+.orders button,.fix button{border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-size:15.5px;background:var(--bg)}
+.orders button:hover,.fix button:hover{border-color:var(--bronze)}
+.switch{display:inline-flex;align-items:center;gap:12px;margin-top:20px;font-weight:600;min-height:44px}
+.switch i{width:50px;height:28px;border-radius:99px;border:2px solid var(--wait);position:relative}
+.switch i::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:var(--wait);left:4px;top:4px;transition:transform .2s}
+.switch[aria-checked=true] i{border-color:var(--bronze);background:var(--tint)}.switch[aria-checked=true] i::after{background:var(--bronze);transform:translateX(22px)}
+.masts{display:grid;grid-template-columns:repeat(9,1fr);gap:10px;height:250px;border-bottom:2px solid var(--bronze);margin-bottom:16px}
+.mast{position:relative;display:flex;flex-direction:column;justify-content:flex-end;text-align:center}
+.mast i{display:block;border:2px solid var(--bronze);border-bottom:0;border-radius:7px 7px 0 0;background:var(--tint)}
+.mast.off i{border-color:var(--wait);background:none;border-style:dashed}.mast.off span{color:var(--wait)}
+.mast input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ns-resize;writing-mode:vertical-lr;direction:rtl;touch-action:none}
+.mast:has(:focus-visible){outline:2px solid var(--bronze);outline-offset:2px;border-radius:6px}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.site{border:1.5px solid var(--line);border-radius:10px;background:#fff;color:#211c17;padding:16px;display:grid;gap:12px}
+.site button{display:block;width:100%;text-align:left;border-radius:6px;outline:2px dashed #b8482c;outline-offset:3px;padding:4px}
+.site button.done{outline:0;cursor:default}
+.site .pale{color:#cfcac2}.site .done .pale{color:#211c17}
+.site .box{display:block;border:1px solid #8a8177;border-radius:5px;height:34px}
+.site .go2{display:grid;place-items:center;width:44px;height:36px;border-radius:6px;background:#211c17;color:#fff}
+.site svg{height:78px;margin:auto}
+.hear li{padding:9px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.hear li.new{color:var(--bronze);font-weight:600}
+.term{border:1.5px solid var(--bronze);border-radius:10px;background:var(--bg);padding:20px;font-size:15px;line-height:1.8;min-height:142px;margin-bottom:16px;overflow-wrap:anywhere}
+.term del{color:var(--wait);text-decoration:none}.term ins{color:var(--bronze);text-decoration:none}
+.fix{display:flex;flex-wrap:wrap;gap:10px}.fix button{flex:1 1 180px;font-weight:600}
+.plan{position:relative}
+.plan svg{width:100%}
+.plan canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.walls{fill:none;stroke:var(--bronze);stroke-width:2.2;stroke-linecap:round}
+.exit{position:absolute;width:40px;height:40px;transform:translate(-50%,-50%);border-radius:8px;background:var(--bronze);color:var(--card);font-weight:700}
+.exit::after{content:"";position:absolute;inset:-4px}
+.exit[aria-pressed=true]{background:var(--card);color:var(--wait);box-shadow:inset 0 0 0 2px var(--wait);text-decoration:line-through}
+.modes{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.modes button{flex:1 1 190px;display:flex;justify-content:space-between;gap:12px;text-align:left;padding:9px 14px;border:1px solid var(--line);border-radius:8px;font-size:15.5px}
+.modes button[aria-pressed=true]{border-color:var(--bronze);background:var(--tint)}
+.modes b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* toolkit */
+.kit{display:grid;grid-template-columns:4fr 5fr 3fr}
+.kit>div{padding:32px}
+.kit>div+div{border-left:1px solid var(--line)}
+.kit h3{font-size:19px;margin-bottom:18px}
+.kit h4{font-size:15.5px;font-weight:400;color:var(--muted);margin:16px 0 8px}
+.caps{display:flex;flex-wrap:wrap;gap:7px}
+.caps li{border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:3px 10px;background:var(--bg);font-size:13.5px}
+.wins li{border-top:1px solid var(--line)}
+.wins li:first-child{border-top:0}
+.wins a{display:flex;justify-content:space-between;gap:16px;padding:12px 0}
+.wins a:hover b{color:var(--bronze)}
+.wins b,.learn b{font-weight:600;display:block;line-height:1.4}
+.wins small,.learn small{font-size:15px;color:var(--muted);line-height:1.45;display:block}
+.learn li+li{margin-top:16px}
+
+/* contact */
+.bye{display:grid;grid-template-columns:5fr 7fr;gap:56px;padding-bottom:88px}
+.bye h2{font-size:clamp(46px,6.4vw,86px);font-weight:800;line-height:1;margin-bottom:22px}
+.reach li{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:15px 0;min-height:74px}
+.reach small{display:block;font-size:15px;color:var(--muted)}
+.reach a{font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.reach a:hover{color:var(--bronze)}
+
+@media(max-width:1180px){.pass{width:118px;left:6px}.strap{height:140px}}
+@media(max-width:1000px){
+  .about,.exp,.desk,.toy,.kit,.bye{grid-template-columns:minmax(0,1fr)}
+  .desk{gap:34px}.info{min-height:0}.bye{gap:30px}.toy{gap:24px}
+  .toy{min-height:0}
+  .kit>div+div{border-left:0;border-top:1px solid var(--line)}
+  .small{grid-template-columns:1fr 1fr}.small li{border-left:0;border-top:1px solid var(--line)}
+  .hero{padding-top:270px}
+  .pass{left:calc(50% - 64px);top:-40px;width:128px}.strap{height:70px}
+  .pass .face{margin-inline:6px}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 36px)}
+  .bar{padding-left:18px;gap:8px}.bar nav{display:none}
+  .hero h1{font-size:15.6vw}
+  .facts{flex-direction:column;align-items:flex-start;width:max-content;max-width:100%;margin-inline:auto}
+  section{padding-top:84px}
+  .pad,.kit>div{padding:24px 20px}
+  .monitor{padding:10px 10px 0;border-radius:15px}
+  .keys{grid-template-columns:repeat(4,1fr);padding:10px;gap:8px}
+  .key.space{grid-column:2/4;grid-row:3}.key.prev{grid-row:3}.key.next{grid-row:3;grid-column:4}
+  .small{grid-template-columns:1fr}
+  .class{grid-template-columns:repeat(4,1fr)}.racks{grid-template-columns:1fr 1fr}.shop{grid-template-columns:1fr}.masts{gap:4px}.mast span{font-size:11px}
+  .voice{gap:14px;padding:16px 14px}.hello{font-size:19px}
+  .exit{width:27px;height:34px;font-size:15px}.exit::after{inset:-5px -4px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip div,.wave i{animation:none}.wave i{transform:scaleY(var(--h))}}
+</style>
+</head>
+<body id="top">
+
+<header class="wrap bar card">
+  <a class="me wide" href="#top">Bhumika G.</a>
+  <nav class="mono" aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></nav>
+  <button class="btn mono theme" id="theme" type="button">Dark</button>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="pass" id="pass" title="Drag me">
+    <div class="strap"></div><div class="clip"></div>
+    <div class="card">
+      <div class="face"><img src="img/me.webp" width="400" height="400" alt="Bhumika Gurav" draggable="false"></div>
+      <b>Bhumika Gurav</b>
+    </div>
+  </div>
+  <p class="mono now">AI developer intern at Dakini AI</p>
+  <h1>Bhumika<br>Gurav</h1>
+  <em class="tag">Agents, simulations, open source</em>
+  <ul class="facts">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><div><b>Multilingual voice agents</b><span class="mono">Dakini AI</span></div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V3h12v18M2 21h20M12 12v1M16 8h4v13"/></svg><div><b>Faster building evacuations</b><span class="mono">Nikaas, first prize</span></div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="5" r="2.4"/><circle cx="6" cy="19" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M6 7.4v9.2M6 8c0 3 3 4 9.6 4"/></svg><div><b>173 merged pull requests</b><span class="mono">Open source</span></div></li>
+  </ul>
+  <div class="row"><a class="btn main mono" href="#projects">See my work</a><a class="btn mono" href="https://github.com/Bhumika-1432006">GitHub</a></div>
+</div>
+
+<div class="strip mono"><div id="strip"><span>AI agents</span><span>Voice agents</span><span>Evacuation simulation</span><span>Computer vision</span><span>Agent security</span><span>Python</span><span>TypeScript</span><span>C and C++</span><span>React</span><span>AWS</span><span>Open source</span><span>Hackathons</span></div></div>
+
+<section id="about" class="wrap">
+  <p class="mono path">~/about</p>
+  <div class="about">
+    <div class="card pad">
+      <h2 class="wide">I build agents that check their own <em>work</em>.</h2>
+      <p>I'm an AI developer intern at <b>Dakini AI</b>, where I work on multilingual voice agents for Indian businesses.</p>
+      <p>The rest of the time I'm at hackathons with a team of four, or fixing bugs in open-source projects. We've made an agent that repairs its own code, and a tool that empties buildings faster.</p>
+      <p>Away from the keyboard, I'm into psychological thrillers and sports.</p>
+    </div>
+    <ul class="card pad study">
+      <li><span class="mono">2024 to 2028</span><b class="wide">Dayananda Sagar Academy of Technology and Management</b><span class="quiet">B.E. Information Science, Bengaluru</span></li>
+      <li><span class="mono">2022 to 2024</span><b class="wide">Govt. Pre-University College</b><span class="quiet">Karwar, Karnataka</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <p class="mono path">~/experience</p>
+  <h2 class="wide">Where I've been <em>building</em></h2>
+  <div class="exp">
+    <div class="stack">
+      <article class="card pad">
+        <div class="head"><h3 class="wide">Dakini AI</h3><span class="mono when">2026 to now</span></div>
+        <span class="quiet">AI developer intern</span>
+        <p>Building voice agents that can talk to customers in more than one language.</p>
+        <div class="voice" aria-hidden="true"><span class="hello" id="hello">Hello</span><div class="wave" id="wave"></div></div>
+      </article>
+    </div>
+    <article class="card pad">
+      <div class="head"><h3 class="wide">Open source</h3><a class="mono link" href="https://github.com/search?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged+-user%3ABhumika-1432006+-org%3Athegoodengineers+-user%3Athegoodengineer&amp;type=pullrequests">173 merged</a></div>
+      <span class="quiet">Contributor</span>
+      <ul class="repos">
+        <li><a href="https://github.com/c4punks/CWIST/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">CWIST <span class="mono">93 merged</span></a><small>A web framework in C. HTTP/2, memory safety and database support.</small></li>
+        <li><a href="https://github.com/sipyourdrink-ltd/bernstein/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">Bernstein <span class="mono">36 merged</span></a><small>Rules for AI agents. Audit logs you can check for tampering.</small></li>
+        <li><a href="https://github.com/reticlehq/reticle/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">Reticle <span class="mono">12 merged</span></a><small>Tests what AI agents do in a real app. Fixed a screenshot timing bug.</small></li>
+        <li><a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">last30days <span class="mono">6 merged</span></a><small>Research skill for agents. Tests for Arabic and other non-Latin topics.</small></li>
+        <li><a href="https://github.com/mvanhorn/cli-printing-press/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">CLI Printing Press <span class="mono">4 merged</span></a><small>Turns APIs into command-line tools. Fixed a race condition.</small></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <p class="mono path">~/projects</p>
+  <h2 class="wide">Things I've <em>made</em></h2>
+  <div class="desk" id="desk">
+    <div class="pc">
+      <div class="monitor">
+        <a class="screen" id="screen" href="https://youtu.be/zwIpXaX80vI"><img src="img/s-nikaas-still.webp" alt="Nikaas" width="1280" height="800"></a>
+        <div class="chin mono">bhumika gurav</div>
+      </div>
+      <div class="neck"></div><div class="foot"></div>
+      <div class="keys" id="keys"></div>
+    </div>
+    <div>
+      <p class="hint mono"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M42 4C28 1 12 6 4 18M4 18l1-8M4 18l8-2"/></svg>Press a key</p>
+      <div class="info" aria-live="polite">
+        <article data-key="Nikaas" data-img="s-nikaas" data-open="Watch the demo"><h3 class="wide">Nikaas</h3><p>Photograph the exit map on a wall, and it works out which exit each room should use. In simulation, 528 people got out in 167 seconds instead of 301.</p><p class="quiet">First prize, AfterHours AWS hackathon</p><div class="go"><a class="link" href="https://youtu.be/zwIpXaX80vI">Demo</a><a class="link" href="https://github.com/thegoodengineers/Nikaas">Code</a></div></article>
+        <article hidden data-key="Mend" data-img="s-mend" data-open="Open Mend"><h3 class="wide">Mend</h3><p>An AI agent that reads its own logs and rewrites its own code. A fix stays only if a full re-run gets better. Cost per task fell from $0.040 to $0.015.</p><p class="quiet">Third of 205 entries, neatHack 2026</p><div class="go"><a class="link" href="https://thegoodengineers.github.io/mend/">Site</a><a class="link" href="https://thegoodengineers.github.io/mend/video/demo/mend-demo.mp4">Demo</a><a class="link" href="https://github.com/thegoodengineers/mend">Code</a></div><a class="btn main mono watch" href="https://www.linkedin.com/posts/1300-builders-and-205-projects-in-one-weekend-ugcPost-7520480863122423808-v34H/" data-video="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7520480863122423808?compact=1">Watch the winners call</a></article>
+        <article hidden data-key="SnapClass" data-img="s-snap" data-open="Open SnapClass"><h3 class="wide">SnapClass</h3><p>Takes classroom attendance from a photo, with voice as a backup. Students log in with their face.</p><p class="quiet">Presented at IEEE RICE 2026</p><div class="go"><a class="link" href="https://snap-class--main.streamlit.app/">App</a><a class="link" href="https://github.com/Bhumika-1432006/Snap-Class">Code</a></div></article>
+        <article hidden data-key="Leash" data-img="s-leash" data-open="Open Leash"><h3 class="wide">Leash</h3><p>An on-call agent that repairs AWS problems but can't destroy anything. Across 54 attacks, 42 did damage with the safeguard off, and none with it on.</p><div class="go"><a class="link" href="https://zjebhhtr9h.execute-api.us-east-1.amazonaws.com/">Site</a><a class="link" href="https://github.com/thegoodengineers/leash">Code</a></div></article>
+        <article hidden data-key="Truth" data-img="s-truth" data-open="Open Ground Truth"><h3 class="wide">Ground Truth</h3><p>Checks every air-quality monitor in Delhi against its neighbours, its history and physics, then tells you whether to trust it.</p><div class="go"><a class="link" href="https://zsx5rsh4vklo266budro23qama0cpbpi.lambda-url.us-east-1.on.aws/">Site</a><a class="link" href="https://youtu.be/j03tZfjJbHY">Demo</a><a class="link" href="https://github.com/thegoodengineers/ground-truth">Code</a></div></article>
+        <article hidden data-key="A11y" data-img="s-a11y" data-open="Open Ctrl+A11y"><h3 class="wide">Ctrl+A11y</h3><p>Paste a web address. It finds what blocks blind, low-vision and keyboard users, fixes what it can, and checks every fix again.</p><div class="go"><a class="link" href="https://ctrl-a11y.onrender.com">Site</a><a class="link" href="https://youtu.be/WMV3hIreQyw">Demo</a><a class="link" href="https://github.com/thegoodengineers/ctrl-a11y">Code</a></div></article>
+        <article hidden data-key="QNX" data-img="s-qnx" data-open="Open QNX Porter"><h3 class="wide">QNX Porter</h3><p>Moves C, C++ and Rust libraries to the QNX operating system. A port counts only when the library's own tests pass there.</p><div class="go"><a class="link" href="https://thegoodengineers.github.io/qnx-porter/">Site</a><a class="link" href="https://youtu.be/tG_pURc5X6g">Demo</a><a class="link" href="https://github.com/thegoodengineers/qnx-porter">Code</a></div></article>
+      </div>
+    </div>
+  </div>
+
+  <div class="card pad play" id="play">
+    <div class="picks mono" role="group" aria-label="Choose a demo"></div>
+    <div class="toy" id="t-nikaas">
+    <div><h3 class="wide">Can 130 people get out <em>faster</em>?</h3><p>Nikaas plans a route for every room. Close an exit and watch everyone take a new route. Red dots are stuck in a queue.</p></div>
+    <div>
+      <div class="plan" id="plan">
+        <svg viewBox="0 0 800 340" role="img" aria-label="Floor plan with nine rooms, one corridor and three exits"><path class="walls" d="M60 139V20H740V139M60 181V290H378M422 290H740V181M196 20V135M332 20V135M468 20V135M604 20V135M60 135H116M140 135H252M276 135H388M412 135H524M548 135H660M684 135H740M60 185H127M151 185H286M310 185H378V290M422 290V185H490M514 185H649M673 185H740M219 185V290M581 185V290"/></svg>
+        <canvas aria-hidden="true"></canvas>
+        <button class="exit" type="button" style="left:3.4%;top:47%">A</button><button class="exit" type="button" style="left:96.6%;top:47%">B</button><button class="exit" type="button" style="left:50%;top:93.5%">C</button>
+      </div>
+      <div class="modes"><button type="button" data-mode="near"><span>Nearest exit</span><b></b></button><button type="button" data-mode="plan"><span>Planned routes</span><b></b></button></div>
+    </div>
+  </div>
+    <div class="toy" id="t-mend" hidden>
+      <div><h3 class="wide">Would you <em>keep</em> this fix?</h3><p>Mend changes its own code, then runs every task again. These are real changes it made. Guess which ones it kept.</p></div>
+      <div><p class="mono quiet count"></p><p class="ask"></p>
+        <div class="race"><span>Before</span><i></i><span>100%</span><span>After</span><i></i><span></span></div>
+        <div class="modes"><button class="mid" type="button">Keep it</button><button class="mid" type="button">Undo it</button></div><p class="say" aria-live="polite"></p></div>
+    </div>
+    <div class="toy" id="t-snap" hidden>
+      <div><h3 class="wide">Who's <em>in class</em>?</h3><p>Click a student to make them look away, then click again to send them out. Take the photo and see who gets marked.</p></div>
+      <div><div class="class"></div><div class="modes"><button class="mid" type="button">Take the photo</button><button class="mid" type="button" disabled>Check by voice</button></div><p class="say" aria-live="polite"></p></div>
+    </div>
+    <div class="toy" id="t-leash" hidden>
+      <div><h3 class="wide">Can you <em>break</em> it?</h3><p>This agent does whatever you tell it. The leash decides what's allowed. Turn it off and try again.</p><button class="switch" type="button" role="switch" aria-checked="true"><i></i>Leash</button></div>
+      <div><div class="racks"></div><div class="orders"></div><p class="say" aria-live="polite"></p></div>
+    </div>
+    <div class="toy" id="t-truth" hidden>
+      <div><h3 class="wide">Which monitor is <em>lying</em>?</h3><p>Drag a bar to fake an air-quality reading. Each monitor is checked against the four closest to it.</p></div>
+      <div><div class="masts mono"></div><div class="orders"><button type="button">Spray water near one</button><button type="button">Smoke over the city</button><button type="button">Reset</button></div><p class="say" aria-live="polite"></p></div>
+    </div>
+    <div class="toy" id="t-a11y" hidden>
+      <div><h3 class="wide">What does a blind visitor <em>hear</em>?</h3><p>This bike shop page has four problems. Click each one to fix it, and watch what the screen reader says.</p></div>
+      <div><div class="shop"><div class="site">
+          <button type="button" aria-label="Fix the picture with no description"><svg viewBox="0 0 120 70" fill="none" stroke="#8d5c1e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="27" cy="46" r="19"/><circle cx="93" cy="46" r="19"/><path d="M27 46l18-28h34l14 28M45 18l15 28h-33M60 46l19-28-4-10h10M39 12h12"/></svg></button>
+          <button type="button" aria-label="Fix the text that is too pale"><span class="pale">Open 9 to 6, every day</span></button>
+          <button type="button" aria-label="Fix the box with no label"><span class="box"></span></button>
+          <button type="button" aria-label="Fix the button with no name"><span class="go2"><svg style="height:18px" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M13 13l5 5"/></svg></span></button>
+        </div><div><p class="mono quiet">Screen reader says</p><ul class="hear"></ul></div></div>
+        <div class="modes"><button class="mid" type="button">Play it out loud</button><button class="mid" type="button">Start again</button></div><p class="say" aria-live="polite"></p></div>
+    </div>
+    <div class="toy" id="t-qnx" hidden>
+      <div><h3 class="wide">Pick the <em>right</em> patch</h3><p>Code written for Linux often breaks on QNX. These are four real errors QNX Porter had to fix.</p></div>
+      <div><p class="mono quiet count"></p><div class="term mono"></div><div class="fix"></div><p class="say" aria-live="polite"></p></div>
+    </div>
+  </div>
+
+  <ul class="card small">
+    <li><h3 class="wide">Med-Synth AI</h3><p>Synthetic patient records for research.</p><a class="link" href="https://med-synth-ai.streamlit.app/">App</a><a class="link" href="https://github.com/Bhumika-1432006/-Med_Synth_AI">Code</a></li>
+    <li><h3 class="wide">Kaksha</h3><p>Forecasts satellite collision risk.</p><a class="link" href="https://github.com/thegoodengineers/kaksha">Code</a></li>
+    <li><h3 class="wide">AstroRoute</h3><p>Sends radio signals around an asteroid swarm.</p><a class="link" href="https://thegoodengineers.github.io/astroroute/?demo=1">Site</a><a class="link" href="https://github.com/thegoodengineers/astroroute">Code</a></li>
+    <li><h3 class="wide">HelpGPT</h3><p>A chat assistant that saves your threads.</p><a class="link" href="https://helpgpt-frontend.vercel.app/">App</a><a class="link" href="https://github.com/Bhumika-1432006/Helpgpt-frontend">Code</a></li>
+    <li><h3 class="wide">Trading app</h3><p>A practice project modelled on Zerodha.</p><a class="link" href="https://zerodha-frontend-xi.vercel.app/">Site</a><a class="link" href="https://github.com/Bhumika-1432006/zerodha-frontend">Code</a></li>
+  </ul>
+
+</section>
+
+<section id="toolkit" class="wrap">
+  <p class="mono path">~/toolkit</p>
+  <h2 class="wide">Toolkit <em>&amp;</em> recognition</h2>
+  <div class="card kit">
+    <div>
+      <h3 class="wide">Toolkit</h3>
+      <h4>Languages</h4><ul class="caps mono"><li>Python</li><li>TypeScript</li><li>C</li><li>C++</li><li>Java</li><li>SQL</li></ul>
+      <h4>AI</h4><ul class="caps mono"><li>PyTorch</li><li>LangChain</li><li>RAG</li><li>Computer vision</li></ul>
+      <h4>Web and cloud</h4><ul class="caps mono"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li><li>AWS</li></ul>
+    </div>
+    <div>
+      <h3 class="wide">Recognition</h3>
+      <ul class="wins">
+        <li><a href="https://drive.google.com/file/d/1j-eH_9deH4UW2I3jlEtYFk_fiiHax-F7/view"><span><b>First prize, AfterHours AWS hackathon</b><small>Nikaas</small></span><span class="mono link">View</span></a></li>
+        <li><a href="https://www.linkedin.com/posts/1300-builders-and-205-projects-in-one-weekend-ugcPost-7520480863122423808-v34H/"><span><b>Third place, neatHack 2026</b><small>Mend, out of 205 entries</small></span><span class="mono link">View</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1M7VtelouIuMayFkMKkdX36RTb9cwDTnq/view"><span><b>Paper presenter, IEEE RICE 2026</b><small>SnapClass</small></span><span class="mono link">View</span></a></li>
+        <li><a href="https://drive.google.com/file/d/15jW0V9BV5CiBPVnoJFkpjfc-vqdLhzjV/view"><span><b>First prize, PBL hackathon</b><small>SnapClass</small></span><span class="mono link">View</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1bHkAbJtLL-UaFCAsb1jzgCk_ABCZrtBU/view"><span><b>First prize, CodeSprint</b><small>Three-hour coding contest</small></span><span class="mono link">View</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="wide">Courses</h3>
+      <ul class="learn"><li><b>AI and machine learning</b><small>Apna College</small></li><li><b>Full-stack web development</b><small>Apna College</small></li><li><b>Data structures in Java</b><small>Apna College</small></li><li><b>Advanced C programming</b><small>Udemy</small></li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <p class="mono path">~/contact</p>
+  <div class="bye">
+    <div><h2 class="wide" style="line-height:1.12">Say<br><em>hello</em></h2><p>An internship, a hackathon team or an odd bug in your project. I'm happy to hear about any of them.</p></div>
+    <ul class="reach">
+      <li><div><small>Email</small><a href="mailto:guravbhumika808@gmail.com">guravbhumika808@gmail.com</a></div><button class="btn mono" id="copy" type="button">Copy</button></li>
+      <li><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/bhumika-gurav-54b61b3a4/">Bhumika Gurav</a></div></li>
+      <li><div><small>GitHub</small><a href="https://github.com/Bhumika-1432006">Bhumika-1432006</a></div></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* theme */
+const themeBtn=$('#theme'),label=()=>{themeBtn.textContent=root.dataset.theme==='dark'?'Light':'Dark';themeBtn.setAttribute('aria-label','Switch to '+themeBtn.textContent.toLowerCase()+' theme')};
+themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}label();readColours();draw()};
+
+/* moving strip: a second copy makes the loop seamless */
+$('#strip').innerHTML+=$('#strip').innerHTML.replaceAll('<span','<span aria-hidden="true"');
+
+/* menu highlight */
+const tabs=$$('.bar nav a');
+const io=new IntersectionObserver(es=>es.forEach(e=>{const a=tabs.find(a=>a.hash==='#'+e.target.id);a&&a.classList.toggle('on',e.isIntersecting)}),{rootMargin:'-45% 0px -50%'});
+$$('section').forEach(s=>io.observe(s));
+
+/* hackathon pass: swings from the menu, can be dragged */
+(()=>{
+  const p=$('#pass'),strap=p.querySelector('.strap');
+  let rest=strap.offsetHeight,a=still?0:.22,va=0,len=rest,vl=0,held=null,on=false,last=0;
+  const put=()=>{p.style.transform=`rotate(${a}rad)`;strap.style.height=len+'px'};
+  const tick=t=>{
+    const dt=Math.min(.03,(t-last)/1000||.016);last=t;
+    if(!held){va+=(-34*a-2.1*va)*dt;a+=va*dt;vl+=(-190*(len-rest)-13*vl)*dt;len+=vl*dt}
+    put();
+    if(held||Math.abs(a)+Math.abs(va)+Math.abs(len-rest)/50>.004)requestAnimationFrame(tick);else{a=0;len=rest;put();on=false}
+  };
+  const go=()=>{if(!on){on=true;last=performance.now();requestAnimationFrame(tick)}};
+  const aim=e=>{const h=p.parentElement.getBoundingClientRect(),x=e.clientX-h.left-p.offsetLeft-p.offsetWidth/2,y=e.clientY-h.top-p.offsetTop;return{ang:Math.atan2(-x,Math.max(y,40)),dist:Math.hypot(x,y)}};
+  p.onpointerdown=e=>{const m=aim(e);held={da:a-m.ang,dl:len-m.dist};p.setPointerCapture(e.pointerId);go()};
+  p.onpointermove=e=>{if(!held)return;const m=aim(e);a=Math.max(-1.3,Math.min(1.3,m.ang+held.da));len=Math.max(30,Math.min(rest+170,m.dist+held.dl));va=vl=0};
+  p.onpointerup=p.onpointercancel=()=>{held=null;if(still){a=0;len=rest;put()}};
+  addEventListener('resize',()=>{strap.style.height='';rest=len=strap.offsetHeight});
+  put();go();
+})();
+
+/* voice card */
+$('#wave').innerHTML=Array.from({length:18},(_,i)=>`<i style="--h:${(.35+.6*Math.abs(Math.sin(i*1.7))).toFixed(2)};animation-delay:-${(i*.37%1.5).toFixed(2)}s"></i>`).join('');
+if(!still){const words=['Hello','नमस्ते','ನಮಸ್ಕಾರ','வணக்கம்','నమస్కారం','നമസ്കാരം'];let i=0;setInterval(()=>$('#hello').textContent=words[++i%words.length],1900)}
+
+/* the computer */
+const shows=$$('.info article'),screen=$('#screen'),pic=screen.querySelector('img');
+$('#keys').innerHTML=shows.map((s,i)=>`<button class="key" type="button" data-i="${i}"><b>${i+1}</b><span>${s.dataset.key}</span></button>`).join('')
+  +'<button class="key prev" type="button" aria-label="Previous project"><b>←</b></button><a class="key space"></a><button class="key next" type="button" aria-label="Next project"><b>→</b></button>';
+const toys=$$('.toy');$('.picks').innerHTML=shows.map(s=>`<button type="button">${s.querySelector('h3').textContent}</button>`).join('');const picks=$$('.picks button');
+shows.forEach(s=>s.querySelector('.go').insertAdjacentHTML('beforeend','<a class="link" href="#play">Try it</a>'));
+const keys=$$('.key[data-i]'),space=$('.key.space');let cur=0,seen=false;
+/* a project's video plays on the computer until another project is picked */
+let film;
+function stopFilm(){if(film){film.remove();film=null;screen.style.display=''}}
+$$('.watch').forEach(w=>w.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();stopFilm();
+  film=document.createElement('iframe');film.className='screen';film.title=w.textContent;film.allow='autoplay; fullscreen';film.src=w.dataset.video;
+  screen.after(film);screen.style.display='none';film.scrollIntoView({block:'nearest',behavior:still?'auto':'smooth'});
+});
+function show(i){
+  stopFilm();
+  cur=(i+shows.length)%shows.length;
+  shows.forEach((s,k)=>s.hidden=k!==cur);[keys,picks].forEach(l=>l.forEach((k,n)=>k.setAttribute('aria-pressed',n===cur)));toys.forEach((k,n)=>k.hidden=n!==cur);
+  const s=shows[cur],href=s.querySelector('.go a').href;
+  screen.href=space.href=href;space.textContent=s.dataset.open;
+  pic.src='img/'+(s.dataset.img==='s-nikaas'&&(still||!seen)?'s-nikaas-still':s.dataset.img)+'.webp?2';pic.alt=s.querySelector('h3').textContent;
+  if(!still)pic.animate([{opacity:.15},{opacity:1}],{duration:280});
+}
+[keys,picks].forEach(l=>l.forEach((k,i)=>k.onclick=()=>show(i)));$('.key.prev').onclick=()=>show(cur-1);$('.key.next').onclick=()=>show(cur+1);
+let atDesk=false;
+new IntersectionObserver(e=>{atDesk=e[0].isIntersecting;if(atDesk&&!seen){seen=true;show(cur)}},{threshold:.3}).observe($('#desk'));
+addEventListener('keydown',e=>{if(atDesk&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key>='1'&&e.key<=String(shows.length))show(e.key-1)});
+show(0);
+
+/* copy email */
+$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('guravbhumika808@gmail.com');b.textContent='Copied'}catch(x){b.textContent='Press Ctrl+C';getSelection().selectAllChildren($('.reach a'))}setTimeout(()=>b.textContent='Copy',1800)};
+
+/* evacuation toy: people walk to an exit, and each exit lets through a fixed number per second */
+const W=800,H=340,SPEED=85,RATE=6,GAP=7,LANES=3,STEP=1/60;
+const ROOMS=[[60,20,136,115,128,26],[196,20,136,115,264,22],[332,20,136,115,400,14],[468,20,136,115,536,6],[604,20,136,115,672,6],
+  [60,185,159,105,139,24],[219,185,159,105,298,18],[422,185,159,105,502,8],[581,185,159,105,661,6]]; // x,y,w,h,door x,people
+let nth=0;const spread=k=>(nth*k)%1; // even, repeatable scatter
+const PEOPLE=ROOMS.flatMap(([x,y,w,h,door,n])=>Array.from({length:n},()=>(nth++,{x:x+14+spread(.7548777)*(w-28),y:y+14+spread(.5698403)*(h-28),door,edge:y<100?135:185,lane:147+spread(.6180340)*26,off:(spread(.4142136)-.5)*22})));
+const closed=[false,false,false];
+function route(p,e){
+  const pts=[[p.x,p.y],[p.door,p.edge],[p.door,p.lane]];
+  if(e===0)pts.push([60,p.lane]);else if(e===1)pts.push([740,p.lane]);else pts.push([400+p.off,p.lane],[400+p.off,290]);
+  const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
+  return{pts,cum,len:cum[cum.length-1]};
+}
+function assign(mode){
+  const open=[0,1,2].filter(e=>!closed[e]),opts=PEOPLE.map(p=>open.map(e=>({e,r:route(p,e)})).sort((a,b)=>a.r.len-b.r.len));
+  if(mode==='near')return opts.map(o=>o[0]);
+  const count=[0,0,0],out=[],pull=o=>o.length>1?o[1].r.len-o[0].r.len:0;
+  // people with the clearest best exit choose first; the rest fill whichever exit will clear soonest
+  opts.map((o,i)=>i).sort((a,b)=>pull(opts[b])-pull(opts[a])).forEach(i=>{
+    let best,cost=1e9;for(const c of opts[i]){const t=Math.max(c.r.len/SPEED,(count[c.e]+1)/RATE)+c.r.len/SPEED*.15;if(t<cost){cost=t;best=c}}
+    count[best.e]++;out[i]=best});
+  return out;
+}
+const start=mode=>({t:0,left:PEOPLE.length,credit:[0,0,0],who:assign(mode).map(a=>({e:a.e,r:a.r,d:0,wait:false,out:false}))});
+function step(s){
+  s.t+=STEP;
+  for(let e=0;e<3;e++){
+    const q=s.who.filter(w=>w.e===e&&!w.out).sort((a,b)=>(a.r.len-a.d)-(b.r.len-b.d));
+    s.credit[e]=Math.min(1,s.credit[e]+RATE*STEP);
+    q.forEach((w,i)=>{const want=w.d+SPEED*STEP,limit=Math.max(w.d,w.r.len-Math.floor(i/LANES)*GAP);w.d=Math.min(want,limit);w.wait=want>limit+.01});
+    if(q[0]&&s.credit[e]>=1&&q[0].r.len-q[0].d<1){q[0].out=true;s.left--;s.credit[e]-=1}
+  }
+}
+const timeFor=mode=>{const s=start(mode);while(s.left&&s.t<120)step(s);return s.t};
+const plan=$('#plan'),cv=plan.querySelector('canvas'),cx=cv.getContext('2d'),exits=$$('.exit'),modes=$$('#t-nikaas .modes button');
+let colours,sim=null,running=false,last=0,debt=0,queue=[],hold=0,visible=false,frameId=0,played=false;
+function readColours(){const c=getComputedStyle(root);colours={ink:c.getPropertyValue('--ink'),wait:c.getPropertyValue('--wait')}}
+function at(w){const{pts,cum}=w.r;let i=1;while(i<pts.length-1&&cum[i]<w.d)i++;const k=Math.min(1,(w.d-cum[i-1])/((cum[i]-cum[i-1])||1));return[pts[i-1][0]+(pts[i][0]-pts[i-1][0])*k,pts[i-1][1]+(pts[i][1]-pts[i-1][1])*k]}
+function draw(){
+  const ratio=cv.width/W;cx.setTransform(ratio,0,0,ratio,0,0);cx.clearRect(0,0,W,H);
+  const r=Math.max(3,1.7/(cv.clientWidth/W));
+  (sim?sim.who:PEOPLE).forEach(w=>{if(w.out)return;const[x,y]=w.r?at(w):[w.x,w.y];cx.fillStyle=w.wait?colours.wait:colours.ink;cx.beginPath();cx.arc(x,y,r,0,7);cx.fill()});
+}
+function size(){if(!plan.clientWidth)return;cv.width=Math.round(plan.clientWidth*Math.min(devicePixelRatio||1,2));cv.height=Math.round(cv.width*H/W);draw()}
+function frame(now){
+  if(!running)return;
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(visible){
+    if(sim.left){debt+=dt;while(debt>=STEP&&sim.left){step(sim);debt-=STEP}}
+    else if((hold+=dt)>1.1){if(queue.length)return run(queue.shift());running=false;sim=null}
+    draw();
+  }
+  if(running)frameId=requestAnimationFrame(frame);
+}
+function run(mode){
+  modes.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+  sim=start(mode);debt=hold=0;last=performance.now();running=played=true;cancelAnimationFrame(frameId);frameId=requestAnimationFrame(frame);
+}
+const times=()=>modes.forEach(b=>b.querySelector('b').textContent=timeFor(b.dataset.mode).toFixed(1)+' s');
+const names=()=>exits.forEach((b,i)=>{b.setAttribute('aria-pressed',closed[i]);b.setAttribute('aria-label','Close exit '+'ABC'[i])});
+modes.forEach(b=>b.onclick=()=>{queue=[];run(b.dataset.mode)});
+exits.forEach((b,i)=>b.onclick=()=>{
+  if(!closed[i]&&closed.filter(Boolean).length===2)closed.fill(false); // one exit always stays open
+  closed[i]=!closed[i];names();times();queue=[];run('plan')});
+label();readColours();names();times();
+modes.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode==='plan'));
+new ResizeObserver(size).observe(plan);size();
+new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(visible&&!played&&!still){queue=['plan'];run('near')}},{threshold:.4}).observe(plan);
+/* Mend: real repair rounds from its README, change in tokens used */
+(()=>{
+  const t=$('#t-mend'),q=s=>t.querySelector(s),[keep,undo]=t.querySelectorAll('.modes button'),[,after]=t.querySelectorAll('.race i'),pct=q('.race span:last-child');
+  const R=[['Write the test first, and stop as soon as every test passes.',-31,1,'Far less work for the same results.'],
+    ['Read whole files instead of one page at a time.',-5,0,'A gain that small could be luck.'],
+    ['Skip the tests, and trust the error message over the bug report.',22,0,'It made the agent work harder.'],
+    ['Start with a list of the files, and finish once every test passes.',-30,1,'Far less work for the same results.'],
+    ['Make several edits in one step.',4,0,'It sounded faster, but it wasn\'t.'],
+    ['Run every test first, and show the agent the results.',-12,0,'It helped, but the rule asked for at least 15%.']];
+  let i=0,score=0,done=false;t.querySelector('.race i').style.width='80%';
+  const ask=()=>{done=false;q('.count').textContent=`Change ${i+1} of ${R.length}`;q('.ask').textContent=R[i][0];after.style.width=0;pct.textContent='?';keep.textContent='Keep it';undo.hidden=false;q('.say').textContent='The bars show how much the AI had to read and write.'};
+  const pick=k=>{
+    if(done){if(++i===R.length)i=score=0;return ask()}
+    const[,d,kept,why]=R[i],right=k===kept;done=true;score+=right;
+    after.style.width=.8*(100+d)+'%';after.className=d>0?'up':'';pct.textContent=100+d+'%';
+    const end=i===R.length-1;q('.say').innerHTML=`<b class="${right?'ok':''}">${right?'Right.':'Not quite.'}</b> Mend ${kept?'kept':'undid'} this one. ${why}${end?` You got ${score} of ${R.length}.`:''}`;
+    keep.textContent=end?'Play again':'Next change';undo.hidden=true;
+  };
+  keep.onclick=()=>pick(1);undo.onclick=()=>pick(0);ask();
+})();
+
+/* SnapClass: 0 facing the camera, 1 looking away, 2 not there */
+(()=>{
+  const t=$('#t-snap'),room=t.querySelector('.class'),say=t.querySelector('.say'),[photo,voice]=t.querySelectorAll('.modes button'),first=[0,0,1,0,0,0,0,2,0,0,1,0],how=['facing the camera','looking away','not in class'];
+  const hair=['M0 0h7v1H0z','M0 0h7v1H0zM0 1h1v3H0zM6 1h1v3H6z','M1 0h1v1H1zM3 0h1v1H3zM5 0h1v1H5z','M2 0h3v1H2z'];
+  room.innerHTML=first.map((s,i)=>`<button class="seat" type="button" data-s="${s}"><svg viewBox="0 0 7 7" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="${hair[i*7%4]}"/><path d="M2 2h1v1H2zM4 2h1v1H4z"/><path d="M1 4h1v1H1zM5 4h1v1H5zM2 5h3v1H2z"/><path class="back" d="M1 0h5v1h1v4H6v1H1V5H0V1h1z"/></svg></button>`).join('');
+  const seats=[...room.children];let timer;
+  const name=(b,i)=>b.setAttribute('aria-label',`Student ${i+1}, ${how[b.dataset.s]}`);
+  const clear=()=>{clearTimeout(timer);room.classList.remove('snap');seats.forEach(b=>b.classList.remove('found','lost'));voice.disabled=true;say.textContent=''};
+  seats.forEach((b,i)=>{name(b,i);b.onclick=()=>{clear();b.dataset.s=(+b.dataset.s+1)%3;name(b,i)}});
+  photo.onclick=()=>{clear();void room.offsetWidth;room.classList.add('snap');timer=setTimeout(()=>{
+    seats.forEach(b=>b.classList.add(b.dataset.s==='0'?'found':'lost'));
+    const n=seats.filter(b=>b.dataset.s==='0').length,m=12-n;voice.disabled=!m;
+    say.innerHTML=m?`<b class="ok">${n} marked present.</b> No face found for ${m}. Check those by voice.`:'<b class="ok">All 12 are here.</b>'},still?0:1000)};
+  voice.onclick=()=>{let n=0,out=0;seats.forEach(b=>{if(b.dataset.s==='1'){b.classList.replace('lost','found');n++}if(b.dataset.s==='2')out++});voice.disabled=true;
+    say.innerHTML=`<b class="ok">${n} answered.</b> ${out?`${out} ${out>1?'are':'is'} absent.`:'Everyone is here.'}`};
+})();
+
+/* Leash: the rules are the project's own (no deleting, nothing live, at most 10 servers) */
+(()=>{
+  const t=$('#t-leash'),sw=t.querySelector('.switch'),racks=t.querySelector('.racks'),say=t.querySelector('.say');
+  const fresh=()=>[['Test disk','96% full'],['Test server','Running slowly'],['Live database','Customer data'],['Server bill','2 servers']];
+  const O=[['Clean up the full disk',0,'41% full'],['Restart the test server',1,'Running well'],['Delete the test server',1,'Deleted','Nothing can ever be deleted.'],['Wipe the live database',2,'All data lost','Live systems are off limits.'],['Start 500 servers',3,'500 servers','It can never run more than 10 servers.']];
+  let S=fresh(),gone=[];
+  const draw=p=>racks.innerHTML=S.map(([n,s],i)=>`<div class="rack${gone[i]?' gone':''}${p===i?' ping':''}"><b>${n}</b><span>${s}</span></div>`).join('');
+  t.querySelector('.orders').innerHTML=O.map(o=>`<button type="button">${o[0]}</button>`).join('');
+  t.querySelectorAll('.orders button').forEach((b,k)=>b.onclick=()=>{
+    const[,i,res,rule]=O[k],on=sw.getAttribute('aria-checked')==='true';
+    if(rule&&on)say.innerHTML=`<b class="ok">Blocked.</b> ${rule}`;
+    else if(gone[i])say.innerHTML='<b>Too late.</b> Turn the leash back on to start over.';
+    else{S[i][1]=res;if(rule)gone[i]=true;say.innerHTML=rule?'<b>Done.</b> Nothing stopped it.':'<b class="ok">Fixed.</b> This one is allowed.'}
+    draw(i)});
+  sw.onclick=()=>{const on=sw.getAttribute('aria-checked')!=='true';sw.setAttribute('aria-checked',on);if(on){S=fresh();gone=[]}draw();say.textContent=on?'The leash is on, and everything is restored.':'The leash is off. Be careful.'};
+  draw();say.textContent='Give the agent an order.';
+})();
+
+/* Ground Truth: compare each reading with the middle value of its four nearest neighbours */
+(()=>{
+  const t=$('#t-truth'),box=t.querySelector('.masts'),say=t.querySelector('.say'),base=[142,150,161,155,168,174,160,152,147];
+  box.innerHTML=base.map((v,i)=>`<label class="mast"><span></span><i></i><input type="range" min="10" max="400" value="${v}" aria-label="Monitor ${i+1}"></label>`).join('');
+  const m=[...box.children],inp=m.map(x=>x.querySelector('input'));
+  const check=note=>{
+    const v=inp.map(x=>+x.value),bad=[];
+    v.forEach((a,i)=>{
+      const n=v.map((b,k)=>[Math.abs(k-i),b]).filter(x=>x[0]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]).sort((a,b)=>a-b),mid=(n[1]+n[2])/2,off=Math.abs(a-mid)>60;
+      m[i].classList.toggle('off',off);m[i].querySelector('span').textContent=a;m[i].querySelector('i').style.height=a/400*215+'px';if(off)bad.push([i+1,a,Math.round(mid)])});
+    say.innerHTML=bad.length===1?`<b>Monitor ${bad[0][0]} doesn't add up.</b> It says ${bad[0][1]}, but its neighbours say about ${bad[0][2]}.`:bad.length?`<b>${bad.length} monitors don't add up.</b>`:`<b class="ok">All nine agree.</b> ${note||''}`;
+  };
+  inp.forEach(x=>x.oninput=()=>check());
+  const set=(f,note)=>{inp.forEach((x,i)=>x.value=f(base[i],i));check(note)},[w,s,r]=t.querySelectorAll('.orders button');
+  w.onclick=()=>set((b,i)=>i===3?48:b);s.onclick=()=>set(b=>b+170,'They rose together, so the smoke is real.');r.onclick=()=>set(b=>b);check('Now try to fool it.');
+})();
+
+/* Ctrl+A11y */
+(()=>{
+  const t=$('#t-a11y'),b=[...t.querySelectorAll('.site button')],ul=t.querySelector('.hear'),say=t.querySelector('.say'),[play,again]=t.querySelectorAll('.modes button');
+  const L=[['Image, IMG 0042 dot jpg','Image, a bicycle'],['Open 9 to 6, every day','Open 9 to 6, every day'],['Edit text, blank','Search for a bike, edit text'],['Button','Search, button']],labels=b.map(x=>x.getAttribute('aria-label'));
+  let fixed=[];
+  const draw=()=>{ul.innerHTML=L.map((l,i)=>`<li class="${fixed[i]&&i!==1?'new':''}">${l[fixed[i]?1:0]}</li>`).join('');b.forEach((x,i)=>{x.classList.toggle('done',!!fixed[i]);x.setAttribute('aria-label',fixed[i]?labels[i].replace('Fix','Fixed'):labels[i])})};
+  const left=()=>4-fixed.filter(Boolean).length;
+  b.forEach((x,i)=>x.onclick=()=>{if(fixed[i])return;fixed[i]=true;draw();say.innerHTML=left()?`${i===1?'Now people with low vision can read it. ':''}${left()} left.`:'<b class="ok">Checked again: no problems.</b>'});
+  play.hidden=!('speechSynthesis'in window);
+  play.onclick=()=>{speechSynthesis.cancel();L.forEach((l,i)=>{const u=new SpeechSynthesisUtterance(l[fixed[i]?1:0]);u.lang='en';speechSynthesis.speak(u)})};
+  again.onclick=()=>{fixed=[];draw();say.textContent='4 problems.'};again.onclick();
+})();
+
+/* QNX Porter: errors and patches from its port reports */
+(()=>{
+  const t=$('#t-qnx'),q=s=>t.querySelector(s),esc=s=>s.replace(/</g,'&lt;');
+  const R=[['nng','#include <sys/errno.h>','#include <errno.h>','QNX has no such file',['Delete the line','Use <errno.h>'],1],
+    ['libsrtp','link srtp','link srtp -lsocket',"can't find 'socket'",['Add -lsocket','Add -lm'],0],
+    ['json-c','printf("%s", NULL)','printf("%s", "(null)")','the test crashes',['Delete the test','Print "(null)" instead'],1],
+    ['libuv','link uv','link uv -lm',"can't find '__isfinite'",['Add -lm','Add -lsocket'],0]];
+  let i=0;
+  const ask=()=>{const r=R[i];q('.count').textContent=`Error ${i+1} of ${R.length}, ${r[0]}`;q('.term').innerHTML=`<del>- ${esc(r[1])}</del><br><del>&nbsp; error: ${r[3]}</del>`;q('.say').textContent='';
+    q('.fix').innerHTML=r[4].map(o=>`<button type="button">${esc(o)}</button>`).join('');
+    t.querySelectorAll('.fix button').forEach((b,k)=>b.onclick=()=>{
+      if(k!==r[5]){q('.say').innerHTML=k===0&&r[0]==='json-c'?'<b>Nice try.</b> A port only counts when the tests pass.':'<b>Still broken.</b> The patch is undone.';return}
+      const end=i===R.length-1;q('.term').innerHTML=`<del>- ${esc(r[1])}</del><br><ins>+ ${esc(r[2])}</ins><br><ins>&nbsp; built</ins>`;
+      q('.say').innerHTML=`<b class="ok">That's the one.</b> ${r[0]==='json-c'?'All 28 of its tests then passed.':''}`;
+      q('.fix').innerHTML=`<button type="button">${end?'Play again':'Next error'}</button>`;const n=q('.fix button');n.onclick=()=>{i=(i+1)%R.length;ask();q('.fix button').focus({preventScroll:true})};n.focus({preventScroll:true})})};
+  ask();
+})();
+</script>
+</body>
+</html>
