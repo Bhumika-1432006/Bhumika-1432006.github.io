@@ -149,9 +149,10 @@ h3{font-size:23px}
 .watch{margin-top:20px}
 iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
 
-.small{display:grid;grid-template-columns:repeat(5,1fr);margin-top:60px}
+.small{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px}
+.small li:nth-child(n+4){border-top:1px solid var(--line)}
 .small li{padding:24px 22px;border-left:1px solid var(--line)}
-.small li:first-child{border-left:0}
+.small li:nth-child(3n+1){border-left:0}
 .small h3{font-size:17px;margin-bottom:6px}
 .small p{font-size:15.5px;line-height:1.5;color:var(--muted);margin-bottom:10px}
 .small a{margin-right:12px;font-size:15.5px}
@@ -303,7 +304,7 @@ iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
   <ul class="facts">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><div><b>Multilingual voice agents</b><span class="mono">Dakini AI</span></div></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V3h12v18M2 21h20M12 12v1M16 8h4v13"/></svg><div><b>Faster building evacuations</b><span class="mono">Nikaas, first prize</span></div></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="5" r="2.4"/><circle cx="6" cy="19" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M6 7.4v9.2M6 8c0 3 3 4 9.6 4"/></svg><div><b>173 merged pull requests</b><span class="mono">Open source</span></div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="5" r="2.4"/><circle cx="6" cy="19" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M6 7.4v9.2M6 8c0 3 3 4 9.6 4"/></svg><div><b>177 merged pull requests</b><span class="mono">Open source</span></div></li>
   </ul>
   <div class="row"><a class="btn main mono" href="#projects">See my work</a><a class="btn mono" href="https://github.com/Bhumika-1432006">GitHub</a><a class="btn mono" href="https://www.linkedin.com/in/bhumika-gurav-54b61b3a4/">LinkedIn</a></div>
 </div>
@@ -337,9 +338,14 @@ iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
         <p>Building voice agents that can talk to customers in more than one language.</p>
         <div class="voice" aria-hidden="true"><span class="hello" id="hello">Hello</span><div class="wave" id="wave"></div></div>
       </article>
+      <article class="card pad">
+        <div class="head"><h3 class="wide">Shipd (Datacurve)</h3><span class="mono when">Nov 2026 to now</span></div>
+        <span class="quiet">Freelance AI agent evaluator, Project Dawn</span>
+        <p>I write real coding tasks on open-source projects that test whether AI agents check before doing something risky. Then I run several models in Docker and read the transcripts for real failures.</p>
+      </article>
     </div>
     <article class="card pad">
-      <div class="head"><h3 class="wide">Open source</h3><a class="mono link" href="https://github.com/search?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged+-user%3ABhumika-1432006+-org%3Athegoodengineers+-user%3Athegoodengineer&amp;type=pullrequests">173 merged</a></div>
+      <div class="head"><h3 class="wide">Open source</h3><a class="mono link" href="https://github.com/search?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged+-user%3ABhumika-1432006+-org%3Athegoodengineers+-user%3Athegoodengineer&amp;type=pullrequests">177 merged</a></div>
       <span class="quiet">Contributor</span>
       <ul class="repos">
         <li><a href="https://github.com/c4punks/CWIST/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">CWIST <span class="mono">93 merged</span></a><small>A web framework in C. HTTP/2, memory safety and database support.</small></li>
@@ -347,6 +353,9 @@ iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
         <li><a href="https://github.com/reticlehq/reticle/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">Reticle <span class="mono">12 merged</span></a><small>Tests what AI agents do in a real app. Fixed a screenshot timing bug.</small></li>
         <li><a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">last30days <span class="mono">6 merged</span></a><small>Research skill for agents. Tests for Arabic and other non-Latin topics.</small></li>
         <li><a href="https://github.com/mvanhorn/cli-printing-press/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">CLI Printing Press <span class="mono">4 merged</span></a><small>Turns APIs into command-line tools. Fixed a race condition.</small></li>
+        <li><a href="https://github.com/mvanhorn/printing-press-library/pulls?q=is%3Apr+author%3ABhumika-1432006+is%3Amerged">Printing Press Library <span class="mono">9 merged</span></a><small>Ready-made command-line tools. Fixes for Notion and SEC EDGAR.</small></li>
+        <li><a href="https://github.com/future-agi/future-agi/pull/2672">Future AGI <span class="mono">1 merged</span></a><small>Agent evaluation. Fixed a wrong score for multi-class results.</small></li>
+        <li><a href="https://github.com/copperheadhq/copperhead/pull/193">Copperhead <span class="mono">1 merged</span></a><small>Coding agent tool. Its health check now catches a missing tool early.</small></li>
       </ul>
     </article>
   </div>
@@ -426,6 +435,7 @@ iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
   </div>
 
   <ul class="card small">
+    <li><h3 class="wide">Sankhya</h3><p>GPU solver for refinery planning. Up to 8.7x faster than CPU. Smart India Hackathon 2026.</p><a class="link" href="https://sankhya-solver.vercel.app">Site</a><a class="link" href="https://github.com/thegoodengineers/SANKHYA">Code</a></li>
     <li><h3 class="wide">Med-Synth AI</h3><p>Synthetic patient records for research.</p><a class="link" href="https://med-synth-ai.streamlit.app/">App</a><a class="link" href="https://github.com/Bhumika-1432006/-Med_Synth_AI">Code</a></li>
     <li><h3 class="wide">Kaksha</h3><p>Forecasts satellite collision risk.</p><a class="link" href="https://github.com/thegoodengineers/kaksha">Code</a></li>
     <li><h3 class="wide">AstroRoute</h3><p>Sends radio signals around an asteroid swarm.</p><a class="link" href="https://thegoodengineers.github.io/astroroute/?demo=1">Site</a><a class="link" href="https://github.com/thegoodengineers/astroroute">Code</a></li>
@@ -442,8 +452,8 @@ iframe.screen{width:100%;background:#111;scroll-margin:110px 0 20px}
     <div>
       <h3 class="wide">Toolkit</h3>
       <h4>Languages</h4><ul class="caps mono"><li>Python</li><li>TypeScript</li><li>C</li><li>C++</li><li>Java</li><li>SQL</li></ul>
-      <h4>AI</h4><ul class="caps mono"><li>PyTorch</li><li>LangChain</li><li>RAG</li><li>Computer vision</li></ul>
-      <h4>Web and cloud</h4><ul class="caps mono"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li><li>AWS</li></ul>
+      <h4>AI</h4><ul class="caps mono"><li>PyTorch</li><li>LangChain</li><li>RAG</li><li>Computer vision</li><li>Agent evaluation</li></ul>
+      <h4>Web and cloud</h4><ul class="caps mono"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Supabase</li><li>Docker</li><li>Kubernetes</li><li>AWS</li></ul>
     </div>
     <div>
       <h3 class="wide">Recognition</h3>
