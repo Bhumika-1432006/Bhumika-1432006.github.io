@@ -1,0 +1,26 @@
+name: Publish
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v7
+      - name: Unlock
+        env:
+          SITE_KEY: ${{ secrets.SITE_KEY }}
+        run: |
+          mkdir site
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in site.enc -pass env:SITE_KEY | tar -xz -C site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
